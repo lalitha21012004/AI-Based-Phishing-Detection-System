@@ -1,6 +1,6 @@
 AI Security & Classification System
 
-A real-time phishing URL detection and multi-dataset classification dashboard built with Scikit-learn, TensorFlow, Hugging Face Datasets, Matplotlib, and Streamlit (Week 3 — Pynexia Technology AI Internship).
+A real-time phishing URL detection and multi-dataset classification dashboard built with Scikit-learn, TensorFlow, Hugging Face Datasets, Matplotlib, and Streamlit.
 
 Features
 
